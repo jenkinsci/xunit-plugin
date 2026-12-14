@@ -39,7 +39,8 @@ class JUnitTypeTest extends AbstractTest {
                 Arguments.of("test case 3", JUnitInputMetric.class, "junit", 3),
                 Arguments.of("test case 4", JUnitInputMetric.class, "junit", 4),
                 Arguments.of("support rerun of maven-surefire-plugin version", JUnitInputMetric.class, "junit", 5),
-                Arguments.of("support maven surefire report schema version 3", JUnitInputMetric.class, "junit", 6)
+                Arguments.of("support maven surefire report schema version 3", JUnitInputMetric.class, "junit", 6),
+                Arguments.of("support flakes attribute of maven-surefire-plugin 3.5.5", JUnitInputMetric.class, "junit", 7)
         );
     }
 

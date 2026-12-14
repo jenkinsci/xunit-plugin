@@ -120,6 +120,7 @@ THE SOFTWARE.
             <xs:attribute name="group" type="xs:string" />
             <xs:attribute name="time" type="SUREFIRE_TIME"/>
             <xs:attribute name="skipped" type="xs:string" />
+            <xs:attribute name="flakes" type="xs:string" /> <!-- since maven-surefire-plugin 3.5.5 -->
             <xs:attribute name="timestamp" type="xs:string" />
             <xs:attribute name="hostname" type="xs:string" />
             <xs:attribute name="id" type="xs:string" />
