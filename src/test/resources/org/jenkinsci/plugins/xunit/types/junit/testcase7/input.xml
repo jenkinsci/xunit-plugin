@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-failsafe-plugin/xsd/failsafe-test-report.xsd" version="3.0.2" name="surefire35.FlakyIT" time="0.412" tests="3" errors="0" skipped="0" failures="0" flakes="1">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="file.encoding" value="UTF-8"/>
+  </properties>
+  <testcase name="stable" classname="surefire35.FlakyIT" time="0.004"/>
+  <testcase name="alsoStable" classname="surefire35.FlakyIT" time="0.002"/>
+  <testcase name="flaky" classname="surefire35.FlakyIT" time="0.006">
+    <flakyFailure message="expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError">
+      <stackTrace><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at surefire35.FlakyIT.flaky(FlakyIT.java:21)
+]]></stackTrace>
+    </flakyFailure>
+  </testcase>
+</testsuite>
